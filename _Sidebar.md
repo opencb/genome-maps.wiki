@@ -1,2 +1,3 @@
-* Home
-* Goals and motivation
+**Contents**:
+* [[Home]]
+* [[Goals and motivation]]
