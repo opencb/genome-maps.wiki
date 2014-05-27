@@ -4,7 +4,7 @@
 
 Genome Maps has been implemented to be very fast and designed in a modular way. All the web components and visualization technology developed for Genome Maps, and other related projects such as [CellMaps](https://github.com/opencb/cell-maps/wiki), are being developed in [JSorolla](https://github.com/opencb/jsorolla/wiki) JavaScript library. This project implements a JavaScript library for genomic and biological network data visualization and constitute the foundation of Genome Maps.
 
-Genome Maps is written in JavaScript and makes an exhaustive use of the open standards HTML5 and CSS3; also, other open source libraries and technologies are used so Genome Maps runs in all modern web browsers without the installation of any web private technology. To take a quick look visit [Genome Maps](http://www.genomemaps.org/). You can find and cite the paper at Nuc. Acids Res. at http://nar.oxfordjournals.org/content/early/2013/06/08/nar.gkt530.full.
+Genome Maps is written in JavaScript and makes an exhaustive use of the open standards HTML5 and CSS3; also, other open source libraries and technologies are used so Genome Maps runs in all modern web browsers without the installation of any web private technology. To take a quick look visit [Genome Maps](http://www.genomemaps.org/). You can find and cite the paper at Nuc. Acids Res. at http://nar.oxfordjournals.org/content/41/W1/W41.
 
 ### Main features
 Genome Maps allows a **real-time navigation** through big genomic regions:
@@ -33,4 +33,8 @@ Genome Maps project is led by **Ignacio Medina** (imedina@ebi.ac.uk) and begun i
 During these 3 years two people deserve a special mention for their great job done: **Franscisco Salavert** which is the current main developer and **Alejandro de Maria** which was the first developer.
 
 ### How to cite Genome Maps
-If you use Genome Maps in a published project please cite this paper at NAR which is here http://nar.oxfordjournals.org/content/early/2013/06/08/nar.gkt530.full
+If you use Genome Maps in a published project please cite this paper at NAR:
+
+Medina I, Salavert F, Sanchez R, De Maria A, Alonso R, Escobar P, Bleda M, Dopazo J 2013 Genome Maps, a new generation genome browser." Nucleic Acids Res. 41:W41-W46.
+
+which is here http://nar.oxfordjournals.org/content/41/W1/W41.
