@@ -1,8 +1,8 @@
 ***
-
-* [Main Features](##main-features)
-* [About](##about)
-
+* [Main Features](#main-features)
+* [Who is using Genome Maps](#Who-is-using-genome-maps)
+* [About](#about)
+* [How to cite Genome Maps](#how-to-cite-genome-maps)
 ***
 
 ## Welcome to the **Genome Maps** wiki!
