@@ -22,10 +22,11 @@ When OpenCGA is installed custom data files such as BAMs or VCFs can also be loa
 Genome Maps has been designed in a modular way and different components and APIs are provided. This makes very easy to reuse and customize some components. Source code is free and open source.
 
 ### Who is using Genome Maps
-Genome Maps visualization technology is developed in JSorolla to easily be included in other projects. Today there are several projects using Genome Maps technology out there:
+Genome Maps visualization technology is developed in an external project called [JSorolla](https://github.com/opencb/jsorolla/wiki) to easily be included in other projects. Today there are several projects using Genome Maps technology by importing JSorolla, here at EBI Variation is used in EVA, but also in other projects outside EBI:
 * The Genome Browser of ICGC project (https://dcc.icgc.org/search/g)
 * Lens PatSeq Explorer (http://www.lens.org/lens/bio/patseqexplorer)
 * _Chaetomium thermophilum_ genome at EMBL (http://ct.bork.embl.de/ctbrowser)
+* .. may more coming! If you are using please contact me!
 
 ### About
 Genome Maps project is led by **Ignacio Medina** (imedina@ebi.ac.uk) and begun in the _Bioinformatics and Genomics Department_ led by **Joaquin Dopazo** (jdopazo@cipf.es) at [CIPF](http://www.cipf.es/) (Valencia, Spain). Currently Ignacio Medina is working at [EBI Variation] (http://www.ebi.ac.uk/about/people/justin-paschall) led by **Justin Paschall**.
