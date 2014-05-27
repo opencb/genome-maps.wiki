@@ -28,3 +28,4 @@ Genome Maps visualization technology is developed in JSorolla for making easier 
 * _Chaetomium thermophilum_ genome at EMBL (http://ct.bork.embl.de/ctbrowser)
 
 ### About
+Genome Maps project is led by Ignacio Medina (imedina@ebi.ac.uk) and begun in the Bioinformatic and Genomic Department led by Joaquin Dopazo at CIPF (Spain). Currently Ignacio Medina is working at EBI Variation (http://www.ebi.ac.uk/about/people/justin-paschall).
