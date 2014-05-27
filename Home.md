@@ -23,8 +23,8 @@ Genome Maps has been designed in a modular way and different components and APIs
 
 ### Who is using Genome Maps
 Genome Maps visualization technology is developed in JSorolla for making easier to be reuse in other projects. Today there are several projects using Genome Maps technology out there:
-* The Genome Browser of ICGC project https://dcc.icgc.org/search/g
-* Lens PatSeq  Explorer (http://www.lens.org/lens/bio/patseqexplorer)
-
+* The Genome Browser of ICGC project (https://dcc.icgc.org/search/g)
+* Lens PatSeq Explorer (http://www.lens.org/lens/bio/patseqexplorer)
+* _Chaetomium thermophilum_ genome at EMBL (http://ct.bork.embl.de/ctbrowser)
 
 ### About
