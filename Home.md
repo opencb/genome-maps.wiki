@@ -35,6 +35,6 @@ During these 3 years two people deserve a special mention for their great job do
 ### How to cite Genome Maps
 If you use Genome Maps in a published project please cite this paper at NAR:
 
-Medina I, Salavert F, Sanchez R, De Maria A, Alonso R, Escobar P, Bleda M, Dopazo J 2013 Genome Maps, a new generation genome browser." Nucleic Acids Res. 41:W41-W46.
+Medina I, Salavert F, Sanchez R, De Maria A, Alonso R, Escobar P, Bleda M, Dopazo J 2013 "Genome Maps, a new generation genome browser." Nucleic Acids Res. 41:W41-W46.
 
 which can be found at http://nar.oxfordjournals.org/content/41/W1/W41.
