@@ -30,3 +30,6 @@ Genome Maps visualization technology is developed in JSorolla for making easier 
 ### About
 Genome Maps project is led by Ignacio Medina (imedina@ebi.ac.uk) and begun in the Bioinformatic and Genomic Department led by Joaquin Dopazo (jdopazo@cipf.es) at [CIPF](http://www.cipf.es/) (Valencia, Spain). Currently Ignacio Medina is working at EBI Variation (http://www.ebi.ac.uk/about/people/justin-paschall).
 During these 3 years two people deserve a special mention for their fantastic job done: Franscisco Salavert and Alejandro de Maria.
+
+### How to cite Genome Maps
+
