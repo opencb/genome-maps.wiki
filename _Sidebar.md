@@ -1,4 +1,4 @@
-**Contents**:
+**General**
 * [[Home]]
 * [[Goals and motivation]]
 * [[Interface functionality]]
@@ -6,3 +6,9 @@
 * [[Developers]]
 * [[Gallery]]
 * [[Who is using Genome Maps]]
+* [[About]]
+
+**Tutorials**
+* [[Download and Installation]]
+* [[Genome Browser Integration]]
+* [[Displaying custom data]]
