@@ -41,9 +41,7 @@ Genome Maps project is led by **Ignacio Medina** (imedina@ebi.ac.uk) and begun i
 
 During these 3 years two people deserve a special mention for their great job done: **Franscisco Salavert** which is the current main developer and **Alejandro de Maria** which was the first developer.
 
-### How to cite Genome Maps
-If you use Genome Maps in a published project please cite this paper at NAR:
+### Citing Genome Maps
+Medina I., Salavert F., Sanchez R., de Maria A., Alonso R., Escobar P., Bleda M., Dopazo J. **Genome Maps, a new generation genome browser.** _Nucleic Acids Res. 2013 Jul;41(Web Server issue):W41-6. doi: 10.1093/nar/gkt530_ 
 
-Medina I, Salavert F, Sanchez R, De Maria A, Alonso R, Escobar P, Bleda M, Dopazo J 2013 "Genome Maps, a new generation genome browser." Nucleic Acids Res. 41:W41-W46.
-
-which can be found at http://nar.oxfordjournals.org/content/41/W1/W41.
+[NAR](http://nar.oxfordjournals.org/content/41/W1/W41.long) - [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23748955) - [Google Scholar](https://scholar.google.co.uk/scholar?q=Genome+Maps%2C+a+new+generation+genome+browser&btnG=&hl=en&as_sdt=0
