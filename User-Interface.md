@@ -8,7 +8,7 @@ GenomeMaps can be divided in different sections:
 2. **Region overview**, a distant representation of the region of interest.
 3. **Region in detail**, a close visualization of the region of interest and other relevant information.
 
-![results](../wiki/images/genomebrowser/genome_browser.png)
+![results](../wiki/images/user_interface/genome_browser.png)
 
 #### Tool bar
 
