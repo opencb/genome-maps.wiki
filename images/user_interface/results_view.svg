@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.4 r9939"
+   width="1801"
+   height="885"
+   sodipodi:docname="results_view.png"
+   inkscape:export-filename="/home/mb2033/appl/babelomics.wiki/images/genomebrowser/results_view.png"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300">
+  <metadata
+     id="metadata8">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs6" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1006"
+     id="namedview4"
+     showgrid="false"
+     inkscape:zoom="0.49627039"
+     inkscape:cx="1085.1794"
+     inkscape:cy="499.49367"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <rect
+     style="fill:none;stroke:#fa7800;stroke-width:6;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+     id="rect2987"
+     width="1785.1539"
+     height="209.52333"
+     x="8.7219133"
+     y="37.147545" />
+  <rect
+     style="fill:none;stroke:#fa7800;stroke-width:6;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+     id="rect2987-0"
+     width="1781.6265"
+     height="610.65094"
+     x="10.261909"
+     y="266.20935" />
+  <path
+     sodipodi:type="arc"
+     style="fill:#fadaa9;fill-opacity:1;stroke:none"
+     id="path3803"
+     sodipodi:cx="1645.6923"
+     sodipodi:cy="30.094936"
+     sodipodi:rx="18.522943"
+     sodipodi:ry="18.522943"
+     d="m 1664.2152,30.094936 a 18.522943,18.522943 0 1 1 -37.0459,0 18.522943,18.522943 0 1 1 37.0459,0 z"
+     transform="matrix(1.0384615,0,0,1.0384615,-99.629311,-11.843811)" />
+  <flowRoot
+     xml:space="preserve"
+     id="flowRoot3805"
+     style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+     transform="translate(6.8496838,12.823576)"><flowRegion
+       id="flowRegion3807"><rect
+         id="rect3809"
+         width="31.346575"
+         height="49.869461"
+         x="1591.5482"
+         y="-22.62421" /></flowRegion><flowPara
+       id="flowPara3811"
+       style="font-weight:normal;fill:#fa7800;fill-opacity:1;stroke:none;-inkscape-font-specification:Sans">a</flowPara></flowRoot>  <flowRoot
+     xml:space="preserve"
+     id="flowRoot3805-4"
+     style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+     transform="translate(42.489125,23.767938)"><flowRegion
+       id="flowRegion3807-0"><rect
+         id="rect3809-5"
+         width="156.73268"
+         height="37.045883"
+         x="1591.5482"
+         y="-22.62421" /></flowRegion><flowPara
+       id="flowPara3811-2"
+       style="font-size:28px;font-weight:normal;fill:#fa7800;fill-opacity:1;stroke:none;-inkscape-font-specification:Sans">Table view</flowPara></flowRoot>  <path
+     sodipodi:type="arc"
+     style="fill:#fadaa9;fill-opacity:1;stroke:none"
+     id="path3803-4"
+     sodipodi:cx="1645.6923"
+     sodipodi:cy="30.094936"
+     sodipodi:rx="18.522943"
+     sodipodi:ry="18.522943"
+     d="m 1664.2152,30.094936 a 18.522943,18.522943 0 1 1 -37.0459,0 18.522943,18.522943 0 1 1 37.0459,0 z"
+     transform="matrix(1.0384615,0,0,1.0384615,-193.15183,255.31402)" />
+  <flowRoot
+     xml:space="preserve"
+     id="flowRoot3805-2"
+     style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+     transform="translate(-86.672836,281.98141)"><flowRegion
+       id="flowRegion3807-6"><rect
+         id="rect3809-2"
+         width="31.346575"
+         height="49.869461"
+         x="1591.5482"
+         y="-22.62421" /></flowRegion><flowPara
+       id="flowPara3811-7"
+       style="font-weight:normal;fill:#fa7800;fill-opacity:1;stroke:none;-inkscape-font-specification:Sans">b</flowPara></flowRoot>  <flowRoot
+     xml:space="preserve"
+     id="flowRoot3805-4-1"
+     style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+     transform="translate(-51.033436,290.92577)"><flowRegion
+       id="flowRegion3807-0-6"><rect
+         id="rect3809-5-6"
+         width="252.19707"
+         height="32.771358"
+         x="1591.5482"
+         y="-22.62421" /></flowRegion><flowPara
+       id="flowPara3811-2-6"
+       style="font-size:28px;font-weight:normal;fill:#fa7800;fill-opacity:1;stroke:none;-inkscape-font-specification:Sans">Genome browser</flowPara></flowRoot></svg>
