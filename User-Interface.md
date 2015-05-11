@@ -16,14 +16,14 @@ The Tool bar contains the necessary functions to tune the visualization. The ava
 
 | Icon          | Name           | Description  |
 | :-----------: |----------------| --------------|
-| ![karyotype](../wiki/images/genomebrowser/ocb-icon-karyotype.png) | Karyotype | Activate or inactivate Karyotype view |
-| ![chromosome](../wiki/images/genomebrowser/ocb-icon-chromosome.png) | Chromosome | Activate or inactivate Chromosome view |
-| ![region](../wiki/images/genomebrowser/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
-| ![zoom](../wiki/images/genomebrowser/ocb-icon-zoom.png) | Zoom | Zoom in or out. Click on the middle bar to set zoom at the desired level. Click **+** or **-** to slowly increase or decrease the level of zoom. Select **100** to set the zoom at the maximum level (sequence view) or **0** to set the zoom a the farthest view |
-| ![window size](../wiki/images/genomebrowser/ocb-icon-ws.png) | Window size | Specify how big must be the detailed region window in bp |
-| ![position](../wiki/images/genomebrowser/ocb-icon-region-text.png) | Region box | Specify the region or position to examine. Format: `Chr:Start-End` for regions or `Chr:Position` for positions |
-| ![move](../wiki/images/genomebrowser/ocb-icon-move.png) | Move | Move across the region. Use **<** or **>** to move slowly upstream or downstream respectively. Use **<<** or **>>** to move faster. Alternatively, users can use the mouse to move the region by clicking and draging |
-| ![collapse](../wiki/images/genomebrowser/ocb-icon-collapse.png) | Collapse/Expand | Collapse or expand tracks to fit contents |
+| ![karyotype](images/user_interface/ocb-icon-karyotype.png) | Karyotype | Activate or inactivate Karyotype view |
+| ![chromosome](images/user_interface/ocb-icon-chromosome.png) | Chromosome | Activate or inactivate Chromosome view |
+| ![region](images/user_interface/ocb-icon-region.png) | Region overview | Activate or inactivate Region overview |
+| ![zoom](images/user_interface/ocb-icon-zoom.png) | Zoom | Zoom in or out. Click on the middle bar to set zoom at the desired level. Click **+** or **-** to slowly increase or decrease the level of zoom. Select **100** to set the zoom at the maximum level (sequence view) or **0** to set the zoom a the farthest view |
+| ![window size](images/user_interface/ocb-icon-ws.png) | Window size | Specify how big must be the detailed region window in bp |
+| ![position](images/user_interface/ocb-icon-region-text.png) | Region box | Specify the region or position to examine. Format: `Chr:Start-End` for regions or `Chr:Position` for positions |
+| ![move](images/user_interface/ocb-icon-move.png) | Move | Move across the region. Use **<** or **>** to move slowly upstream or downstream respectively. Use **<<** or **>>** to move faster. Alternatively, users can use the mouse to move the region by clicking and draging |
+| ![collapse](images/user_interface/ocb-icon-collapse.png) | Collapse/Expand | Collapse or expand tracks to fit contents |
 
 #### Region overview
 
@@ -31,7 +31,7 @@ In this track users can see a distant representation of the region they are expl
 
 Dragging and dropping in the _Region overview_ will update the _Region in detail_ panel.
 
-![region overview](../wiki/images/genomebrowser/region_overview.png)
+![region overview](images/user_interface/region_overview.png)
 
 #### Region in detail
 
@@ -41,7 +41,7 @@ This panel contains detailed genetic information for the explored region. An ora
 2. **Gene track**, shows genes and transcripts in detail. Solid rectangles represent genes which are coloured by biotype. transcripts are drawn below the gene as small rectangles (exons) and lines (introns). Coloured exons represent coding regions.
 3. **SNP track**, when using high levels of zoom, it indicates the location of known single nucleotide variants (SNPs), otherwise, it shows a histogram summarising the amount of SNPs in this region.
 
-![region in detail](../wiki/images/genomebrowser/region_detail.png)
+![region in detail](images/user_interface/region_detail.png)
 
 
 #### Citing Genome Maps
