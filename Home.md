@@ -1,11 +1,3 @@
-***
-* [Main Features](#main-features)
-* [Who is using Genome Maps](#who-is-using-genome-maps)
-* [About](#about)
-* [How to cite Genome Maps](#how-to-cite-genome-maps)
-
-***
-
 ## Welcome to the **Genome Maps** wiki!
 
 [Genome Maps](http://www.genomemaps.org/) is an open source and high-performance HTML5 web-based genome browser. **Genome Maps** allows to browse several genomes and annotations by fetching data from [CellBase](http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:overview) high-performance REST web services. Custom data (BAMs, VCFs, ...) can also be loaded from remote servers and local disk by using [OpenCGA](https://github.com/opencb/opencga/wiki) server.
