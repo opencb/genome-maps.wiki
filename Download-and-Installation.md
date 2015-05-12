@@ -1,4 +1,6 @@
 This should look like https://github.com/opencb/cellbase/wiki/Download-and-Installation
+...
+
 This tutorial is intended to explain how to download and install Genome Maps. To learn how to clone and build Genome Maps please visit README
 
 ### Getting Genome Maps
