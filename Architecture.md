@@ -10,5 +10,9 @@ Genome Maps can render data from [CellBase](https://github.com/opencb/cellbase) 
 ### Genome Maps Architecture
 Genome Maps has been designed to be highly modular and easy to integrate in other projects. Also, it is very simple to consume and render data from different sources such as ICGC or EMBL-EBI EVA.
 
+##### Genome Maps vs Genome Viewer
+
+##### Tracks, DataAdapters and Renderers
+
 ![Track Architecture Overview](images/gm_track_arch.png)
 
