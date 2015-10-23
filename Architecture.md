@@ -1,5 +1,5 @@
 ### OpenCB Overview
-Genome Maps is the web-based genome browser and _big data_ visualization tool of OpenCB platform, it sits on top of some other projects as can be seen in the next picture:
+Genome Maps is the web-based genome browser and _big data_ visualization tool of OpenCB platform, it sits on top of some other projects of OpenCB as can be seen in the next picture:
 
 ![OpenCB Architecture](images/OpenCB Architecture.png)
 
