@@ -11,6 +11,8 @@ Genome Maps is used by the [International Cancer Genome Consortium (ICGC)](https
 ##### BierApp
 BierApp is a gene/variant prioritization. This interactive tool allows finding genes affected by deleterious variants that segregate along family pedigrees, case-controls or sporadic samples. BierApp uses Genome Maps to visualize variants from the VCFs uploaded, you can login and try BierApp at http://bierapp.babelomics.org/
 
+##### CIBERER Spanish Variant Server
+The CIBERER Spanish Variant Server (CSVS) provides information about the variability of the Spanish population to the scientific/medical community. It is useful for filtering polymorphisms and local variations in the process of prioritizing candidate disease genes. CSVS currently stores information on 578 unrelated Spanish individuals, it is available at http://csvs.babelomics.org/
 
 ### University of Cambridge
 University of Cambridge hosts a default installation for users to browse different genomes and assemblies. It can also brose VCF and BAM data from 1000G Phase project by using a demo OpenCGA installation, it is available at:
