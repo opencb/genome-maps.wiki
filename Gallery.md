@@ -22,4 +22,4 @@ BierApp (http://bierapp.babelomics.org/) uses Genome Maps technology to visualiz
 ### CIBERER Spanish Variant Server
 Spanish Variant Server (http://csvs.babelomics.org/) contains the variavility of more than 500 individuals, Genome Maps technology is used to browse all these data
 
-![CIBERER Spanish Variant Server](images/gm_csvs_screenshot.png)
+![CIBERER Spanish Variant Server](images/gm_csvs_screenshot1.png)
