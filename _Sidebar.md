@@ -10,6 +10,6 @@
 **Tutorials**
 * [[Download and Installation]]
 * [[User Interface]]
-* [[Browsing Big Data from OpenCGA]]
+* [[Using URL parameters]]
 * [[Genome Browser Integration]]
 * [[Displaying custom data]]
