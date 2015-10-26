@@ -6,6 +6,7 @@ Genome Maps accept the following URL paramteres:
  * snp=rs190457976
 
 ##### Some Examples
+You can find some example links here, above parameters can be combined as shown in some of the examples:
 
 1. Default species is set to human, to open a different species:
 
