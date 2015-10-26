@@ -7,8 +7,16 @@ Genome Maps accept the following URL paramteres:
 
 ##### Some Examples
 
-1. This URL will move and fit bRCA2 gene into the screen
+1. Default species is set to human, to open a different species:
 
-    http://genomemaps.org/?gene=BRCA2
+    http://www.genomemaps.org/?species=mmusculus
 
- 
+2. This URL will fit _human_ BRCA2 gene in the screen:
+
+    http://www.genomemaps.org/?gene=BRCA2
+
+3. While this one will open _mouse_ BRAC2 gene:
+
+    http://www.genomemaps.org/?gene=BRCA2&species=mmusculus
+
+4. 
