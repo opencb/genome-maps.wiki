@@ -12,12 +12,16 @@ You can find some example links here, above parameters can be combined as shown 
 
     http://www.genomemaps.org/?species=mmusculus
 
-2. This URL will fit _human_ BRCA2 gene in the screen:
+2. To set a specific region:
+
+    http://www.genomemaps.org/?species=mmusculus&region=5:5555-7777
+
+3. This URL will fit _human_ BRCA2 gene in the screen:
 
     http://www.genomemaps.org/?gene=BRCA2
 
-3. While this one will open _mouse_ BRAC2 gene:
+4. While this one will open _mouse_ BRAC2 gene:
 
-    http://www.genomemaps.org/?gene=BRCA2&species=mmusculus
+    http://www.genomemaps.org/?species=mmusculus&gene=BRCA2
 
-4. 
+5. 
