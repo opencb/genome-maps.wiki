@@ -6,3 +6,9 @@ Genome Maps accept the following URL paramteres:
  * snp=rs190457976
 
 ##### Some Examples
+
+1. This URL will move and fit bRCA2 gene into the screen
+
+    http://genomemaps.org/?gene=BRCA2
+
+ 
