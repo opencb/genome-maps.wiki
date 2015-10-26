@@ -20,6 +20,8 @@ You can find some example links here, above parameters can be combined as shown 
 
     http://www.genomemaps.org/?gene=BRCA2
 
+    http://www.genomemaps.org/?gene=ENSG00000236383
+
 4. While this one will open _mouse_ BRAC2 gene:
 
     http://www.genomemaps.org/?species=mmusculus&gene=BRCA2
