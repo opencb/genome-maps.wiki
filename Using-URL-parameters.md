@@ -1,5 +1,5 @@
 ### URL parameters
-Genome Maps accept the following URL paramteres:
+Genome Maps accept the following URL parameteres:
  * _species_: this changes the species from human (default) to the given, _species_ accept the following format: hsapiens, mmusculus, drerio, ...
  * _region_: specifies the region to be opened, the zoom is automatically calculated, the format is _chr:start-end_, ie. 11:101464999-101471853
  * _gene_: this will fit the given gene name or Ensembl id in the screen
