@@ -14,7 +14,7 @@ You can find some example links here, above parameters can be combined as shown 
 
 2. To set a specific region:
 
-    http://www.genomemaps.org/?species=mmusculus&region=5:5555-7777
+    http://www.genomemaps.org/?species=mmusculus&region=11:101464999-101471853
 
 3. This URL will fit _human_ BRCA2 gene in the screen:
 
@@ -24,4 +24,6 @@ You can find some example links here, above parameters can be combined as shown 
 
     http://www.genomemaps.org/?species=mmusculus&gene=BRCA2
 
-5. 
+5. You can also look for a specific SNP:
+
+    http://www.genomemaps.org/?snp=rs666
