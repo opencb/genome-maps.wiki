@@ -1,14 +1,14 @@
 ### URL parameters
 Genome Maps accept the following URL parameteres:
- * _species_: this changes the species from human (default) to the given, _species_ accept the following format: hsapiens, mmusculus, drerio, ...
- * _region_: specifies the region to be opened, the zoom is automatically calculated, the format is _chr:start-end_, ie. 11:101464999-101471853
- * _gene_: this will fit the given gene name or Ensembl id in the screen
- * _snp_: moves to the SNP position, dbSNP IDs are accepted
+ * _species_: change the species from human (default) to the given, _species_ accept the following format: hsapiens, mmusculus, drerio, ...
+ * _region_: set the region to be opened, the zoom is automatically calculated, the accepted format is _chr:start-end_, ie. 11:101464999-101471853
+ * _gene_: fit the given gene name or Ensembl ID in the screen
+ * _snp_: move to the SNP position, dbSNP IDs are accepted
 
 ##### Some Examples
-You can find some example links here, above parameters can be combined as shown in some of the examples:
+You can find some links here, above parameters can be combined as shown in some of the examples:
 
-1. Default species is set to human, to open a different organism you can add _species_:
+1. Default species is set to human, to open a different organism you can add _species_ parameter:
 
     http://www.genomemaps.org/?species=mmusculus
 
