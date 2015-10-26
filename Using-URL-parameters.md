@@ -1,22 +1,22 @@
 ### URL parameters
 Genome Maps accept the following URL paramteres:
- * species=Mus%20musculus or species=hsapiens
- * region=1:3073253-3074322 or region=1:3073721
- * gene=BRCA2 or gene=ENSG00000236383
- * snp=rs190457976
+ * _species_: this changes the species from human (default) to the given, _species_ accept the following format: hsapiens, mmusculus, drerio, ...
+ * _region_: specifies the region to be opened, the zoom is automatically calculated, the format is _chr:start-end_, ie. 11:101464999-101471853
+ * _gene_: this will fit the given gene name or Ensembl id in the screen
+ * _snp_: moves to the SNP position, dbSNP IDs are accepted
 
 ##### Some Examples
 You can find some example links here, above parameters can be combined as shown in some of the examples:
 
-1. Default species is set to human, to open a different species:
+1. Default species is set to human, to open a different organism you can add _species_:
 
     http://www.genomemaps.org/?species=mmusculus
 
-2. To set a specific region:
+2. To move to a specific region in mouse:
 
     http://www.genomemaps.org/?species=mmusculus&region=11:101464999-101471853
 
-3. This URL will fit _human_ BRCA2 gene in the screen:
+3. This URLs will fit _human_ genes (default species) in the screen, remember you can combine them with _species_:
 
     http://www.genomemaps.org/?gene=BRCA2
 
