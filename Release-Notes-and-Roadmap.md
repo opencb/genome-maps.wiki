@@ -1,6 +1,12 @@
 
 ### Releases notes
 
+##### Version 3.2.0 (September 2015)
+
+
+##### Version 3.1.0 (October 2014)
+
+
 ##### Version 3.0.0 (February 2013)
 The most important feature is that Genome Maps can now visualize BAM and VCF file formats. Th
 
