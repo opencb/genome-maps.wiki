@@ -11,5 +11,5 @@
 * [[Download and Installation]]
 * [[User Interface]]
 * [[Using URL parameters]]
-* [[Genome Browser Integration]]
+* [[How to Integrate Genome Maps]]
 * [[Displaying custom data]]
