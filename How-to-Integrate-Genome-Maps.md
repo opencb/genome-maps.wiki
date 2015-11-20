@@ -1,4 +1,4 @@
-### Genome Maps components
+### Scenarios
 Genome Maps can be integrated in different ways:
 
 1. As itself with all functionalities, including the user login to an OpenCGA instance witch allows users to upload data to be show as tracks.
