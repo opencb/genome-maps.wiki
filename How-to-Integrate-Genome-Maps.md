@@ -3,5 +3,3 @@ Genome maps uses genome-viewer component to display genomic data. To be complete
 
 ### Using JavaScript
 
-
-### Using Polymer web components
