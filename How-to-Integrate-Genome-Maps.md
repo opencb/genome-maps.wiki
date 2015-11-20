@@ -1,9 +1,10 @@
 ### Scenarios
-Genome Maps can be integrated in different ways:
+Main Genome Maps functionalities are:
 
-1. As itself with all functionalities, including the user login to an OpenCGA instance witch allows users to upload data to be show as tracks.
+ 1. Custom track definition to display provided by external web services.
+ 2. CellBase web services providing several tracks with curated biological information.
+ 3. OpenCGA web services witch allows users to upload data (alignments, variants..) to be shown as tracks.
 
-2. With no OpenCGA
 
 Genome maps uses genome-viewer component to display genomic data. To be completed.
 
