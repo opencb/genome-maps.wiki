@@ -19,6 +19,7 @@ You can also easily choose among some built-in species and add more tacks with g
 
 When OpenCGA is installed custom data files such as BAMs or VCFs can also be loaded from remote or local disk. Data files are first indexed to provide a quick navigation and filtering.
 
+![1000g Bam visualization](wiki/images/gm-alignments.jpg)
 Genome Maps has been designed in a modular way and different components and APIs are provided. This makes very easy to reuse and customize some components. Source code is free and open source.
 
 ### Who is using Genome Maps
