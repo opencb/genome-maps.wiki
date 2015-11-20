@@ -2,10 +2,12 @@
 ### Releases notes
 
 ##### Version 3.2.0 (September 2015)
-
+Web design updates.
+CellBase host and OpenCGA host are now configurables.
+On max zoom, codon information is shown when the mouse is on the exon coding region.
 
 ##### Version 3.1.0 (October 2014)
-
+Indexed DB is now used to store tracks information.
 
 ##### Version 3.0.0 (February 2013)
 The most important feature is that Genome Maps can now visualize BAM and VCF file formats. Th
