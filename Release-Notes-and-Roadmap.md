@@ -10,7 +10,7 @@ On max zoom, codon information is shown when the mouse is on the exon coding reg
 Indexed DB is now used to store tracks information.
 
 ##### Version 3.0.0 (February 2013)
-The most important feature is that Genome Maps can now visualize BAM and VCF file formats. Th
+The most important feature is that Genome Maps can now visualize BAM and VCF file formats.
 
 ##### Version 2.2.1 (November 2012)
 Just a couple of minor bugfixes
