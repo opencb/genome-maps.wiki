@@ -1,9 +1,8 @@
+WORK IN PROGRESS
+
+
 Integration
 
-
-### Scenarios
-
-WORK IN PROGRESS
 
 Main track types:
 
@@ -16,4 +15,3 @@ Main track types:
 Genome maps uses genome-viewer component to display genomic data. To be completed.
 
 ### Using JavaScript
-
